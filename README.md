@@ -29,6 +29,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0090-subsets-ii) |
+| [0217-contains-duplicate](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
@@ -44,6 +45,7 @@
 | [0049-group-anagrams](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0076-minimum-window-substring) |
+| [0217-contains-duplicate](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
 ## Linked List
 |  |
@@ -173,6 +175,7 @@
 | [0049-group-anagrams](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0217-contains-duplicate) |
 ## Backtracking
 |  |
 | ------- |
