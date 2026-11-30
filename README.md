@@ -54,6 +54,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0086-partition-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0876-middle-of-the-linked-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +134,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0088-merge-sorted-array) |
+| [0876-middle-of-the-linked-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
