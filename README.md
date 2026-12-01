@@ -35,6 +35,7 @@
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
+| [1901-find-a-peak-element-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
 |  |
@@ -125,6 +126,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0069-sqrtx) |
+| [1901-find-a-peak-element-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -213,6 +215,7 @@
 | [0063-unique-paths-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0073-set-matrix-zeroes) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
+| [1901-find-a-peak-element-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1901-find-a-peak-element-ii) |
 ## Simulation
 |  |
 | ------- |
