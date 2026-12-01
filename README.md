@@ -35,6 +35,7 @@
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [0217-contains-duplicate](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Linked List
 |  |
 | ------- |
@@ -62,6 +64,7 @@
 | [0086-partition-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0086-partition-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0876-middle-of-the-linked-list](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0876-middle-of-the-linked-list) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Math
 |  |
 | ------- |
@@ -216,6 +219,7 @@
 | [0043-multiply-strings](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0067-add-binary) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -232,6 +236,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Merge Sort
 |  |
 | ------- |
@@ -330,4 +335,12 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
