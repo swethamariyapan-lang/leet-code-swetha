@@ -122,6 +122,7 @@
 | [0072-edit-distance](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0091-decode-ways) |
+| [0551-student-attendance-record-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1447-simplified-fractions) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Sliding Window
