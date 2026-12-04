@@ -35,6 +35,7 @@
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
+| [1480-running-sum-of-1d-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -363,4 +364,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0207-course-schedule) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
