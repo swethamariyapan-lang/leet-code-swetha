@@ -30,6 +30,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0090-subsets-ii) |
+| [0198-house-robber](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
@@ -167,6 +168,7 @@
 | [0070-climbing-stairs](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0091-decode-ways) |
+| [0198-house-robber](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0198-house-robber) |
 ## Greedy
 |  |
 | ------- |
