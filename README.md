@@ -36,6 +36,7 @@
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
+| [0781-rabbits-in-forest](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0781-rabbits-in-forest) |
 | [1480-running-sum-of-1d-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1901-find-a-peak-element-ii) |
@@ -56,6 +57,7 @@
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0355-design-twitter) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
+| [0781-rabbits-in-forest](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Linked List
 |  |
@@ -87,6 +89,7 @@
 | [0069-sqrtx](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0089-gray-code) |
+| [0781-rabbits-in-forest](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1447-simplified-fractions) |
 ## Recursion
 |  |
@@ -179,6 +182,7 @@
 | [0044-wildcard-matching](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0055-jump-game) |
+| [0781-rabbits-in-forest](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0781-rabbits-in-forest) |
 ## Trie
 |  |
 | ------- |
