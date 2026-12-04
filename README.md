@@ -120,6 +120,7 @@
 | [0076-minimum-window-substring](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0091-decode-ways) |
 | [1447-simplified-fractions](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1447-simplified-fractions) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -228,6 +229,7 @@
 | [0043-multiply-strings](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0067-add-binary) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bit Manipulation
 |  |
