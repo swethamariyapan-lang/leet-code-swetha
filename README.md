@@ -34,6 +34,7 @@
 | [0217-contains-duplicate](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0496-next-greater-element-i) |
+| [0724-find-pivot-index](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0733-flood-fill) |
 | [1480-running-sum-of-1d-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1514-path-with-maximum-probability) |
@@ -367,5 +368,6 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/swethamariyapan-lang/leet-code-swetha/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
